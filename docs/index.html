@@ -1,0 +1,209 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>사례로 쓰는 상업등기 신청서 — 무료 전자책 + 상업등기 길잡이 프로그램</title><meta name="description" content="가상 회사 사례 59개와 대법원 양식 작성례로 배우는 상업등기 실무서와, 조건별 첨부서류·공과금·기한을 계산하는 프로그램을 무료로 공개합니다"><meta name="robots" content="index,follow"><style>
+:root{
+  --bg:#f5f4f0;--card:#ffffff;--ink:#1c2230;--ink2:#465062;--muted:#7b8292;--line:#e4e1d8;
+  --accent:#1f5fa8;--accent-ink:#ffffff;--accent-soft:#e9f0f9;
+  --warn:#7d5200;--warn-soft:#fdf1d3;--seal:#a8402c;--seal-soft:#f8e6e1;--ok:#2f7a4a;--ok-soft:#e5f2e9;
+  --r:14px;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#13161c;--card:#1c2029;--ink:#e9ebef;--ink2:#b9bfca;--muted:#8a91a0;--line:#2d323c;
+  --accent:#78a9ea;--accent-ink:#0d1420;--accent-soft:#1f2b3d;--warn:#f0c360;--warn-soft:#3a2f17;
+  --seal:#ef8f7c;--seal-soft:#3b221d;--ok:#7fcf9b;--ok-soft:#1c3326}
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.6 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;-webkit-text-size-adjust:100%;word-break:keep-all;overflow-wrap:anywhere}
+a{color:var(--accent)}
+button{font:inherit;color:inherit}
+.app{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1fr}
+aside{padding:20px 16px 40px}
+main{padding:12px 16px 56px;display:none}
+body.detail aside{display:none}
+body.detail main{display:block}
+@media (min-width:960px){
+  .app{grid-template-columns:330px 1fr;gap:8px}
+  aside{display:block!important;position:sticky;top:0;height:100vh;overflow:auto;border-right:1px solid var(--line)}
+  main{display:block!important;padding:28px 28px 64px}
+  .back{display:none!important}
+}
+.brand h1{font-size:21px;line-height:1.3;margin:4px 0 2px;letter-spacing:-.3px}
+.brand p{margin:0;color:var(--muted);font-size:13px}
+.search{margin:16px 0 8px;position:relative}
+.search input{width:100%;padding:11px 14px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);font:inherit}
+.grp{margin-top:18px}
+.grp h2{font-size:12px;font-weight:700;color:var(--muted);margin:0 0 6px 4px;letter-spacing:.2px}
+.item{display:block;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:6px}
+.item .t{font-weight:650;font-size:15.5px}
+.item .s{color:var(--muted);font-size:13px}
+.item.on{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent) inset}
+.item.soon{opacity:.55;pointer-events:none;background:transparent}
+.item.soon .t:after{content:"준비 중";font-size:11px;font-weight:600;margin-left:6px;color:var(--muted);border:1px solid var(--line);border-radius:6px;padding:0 5px}
+.back{display:inline-block;text-decoration:none;font-weight:600;padding:6px 0;margin-bottom:4px}
+.dhead .part{color:var(--muted);font-size:13px;font-weight:600}
+.dhead h1{font-size:24px;line-height:1.3;margin:2px 0 2px;letter-spacing:-.4px}
+.dhead .sub{margin:0 0 14px;color:var(--ink2)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px 14px 6px}
+.cg{margin-bottom:12px}
+.cl{display:block;font-size:13px;font-weight:700;color:var(--ink2);margin-bottom:6px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{border:1px solid var(--line);background:transparent;border-radius:999px;padding:7px 12px;font-size:14px;cursor:pointer;line-height:1.35;text-align:left}
+.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);font-weight:600}
+.tg{display:flex;align-items:center;gap:10px;margin:0 0 12px;cursor:pointer;font-size:14.5px}
+.tg input{position:absolute;opacity:0;width:1px;height:1px}
+.sw{flex:none;width:40px;height:24px;border-radius:12px;background:var(--line);position:relative;transition:.15s}
+.sw:after{content:"";position:absolute;left:3px;top:3px;width:18px;height:18px;border-radius:50%;background:#fff;transition:.15s;box-shadow:0 1px 2px rgba(0,0,0,.25)}
+.tg input:checked + .sw{background:var(--accent)}
+.tg input:checked + .sw:after{left:19px}
+.tg input:focus-visible + .sw{outline:2px solid var(--accent);outline-offset:2px}
+.sep{border-top:1px dashed var(--line);margin:4px 0 12px}
+.money{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.money input,.dt{padding:9px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:inherit;min-width:0;width:220px;max-width:100%}
+.kor{color:var(--muted);font-size:13px}
+.stepper{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.stepper button{border:0;background:transparent;width:38px;height:36px;font-size:18px;cursor:pointer}
+.stepper span{min-width:30px;text-align:center;font-weight:700}
+.hint{color:var(--muted);font-size:12.5px;margin-top:4px}
+.sumbar{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:12px 0}
+.sb{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 10px;text-align:center}
+.sb b{display:block;font-size:16px;line-height:1.3;letter-spacing:-.2px}
+.sb span{font-size:12px;color:var(--muted)}
+.tabs{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin:0 -16px 10px;padding:0 16px;position:sticky;top:0;background:var(--bg);z-index:2;padding-top:6px;padding-bottom:6px}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:none;border:0;background:transparent;padding:8px 12px;border-radius:10px;font-weight:600;color:var(--muted);cursor:pointer;font-size:14.5px}
+.tab[aria-selected="true"]{background:var(--ink);color:var(--bg)}
+.alert{background:var(--warn-soft);color:var(--ink);border-radius:12px;padding:10px 12px;margin-bottom:8px;font-size:14px}
+.alert b{color:var(--warn)}
+.tools{display:flex;align-items:center;gap:8px;margin:2px 0 10px;flex-wrap:wrap}
+.prog{flex:1;min-width:120px;font-size:13px;color:var(--muted)}
+.bar{height:6px;background:var(--line);border-radius:3px;overflow:hidden;margin-top:4px}
+.bar i{display:block;height:100%;background:var(--ok);width:0}
+.btn{border:1px solid var(--line);background:var(--card);border-radius:10px;padding:7px 12px;cursor:pointer;font-size:14px;font-weight:600}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+ol.docs{list-style:none;margin:0;padding:0;counter-reset:d}
+.doc{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:11px 12px 10px 12px;margin-bottom:6px;counter-increment:d}
+.doc label{display:flex;gap:10px;align-items:flex-start;cursor:pointer}
+.doc input{margin:4px 0 0;width:18px;height:18px;accent-color:var(--ok);flex:none}
+.dn{font-weight:650;font-size:15px}
+.dn:before{content:counter(d) ". ";color:var(--muted);font-weight:600}
+.doc.done .dn{text-decoration:line-through;text-decoration-color:var(--muted);color:var(--muted)}
+.dw{font-size:12.5px;color:var(--accent);font-weight:600;margin:2px 0 0 28px}
+.dnote{font-size:13.5px;color:var(--ink2);margin:3px 0 0 28px}
+.dbasis{font-size:12px;color:var(--muted);margin:3px 0 0 28px}
+.tag{display:inline-block;font-size:11px;font-weight:700;border-radius:6px;padding:0 5px;margin-left:5px;vertical-align:2px;line-height:1.6}
+.tag.gz{background:var(--seal-soft);color:var(--seal)}
+.tag.opt{background:var(--accent-soft);color:var(--accent)}
+.rv{display:inline;font-size:11.5px;font-weight:700;background:var(--warn-soft);color:var(--warn);border-radius:5px;padding:0 4px;white-space:normal}
+table.t{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:14px}
+table.t th,table.t td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.t th{font-size:12.5px;color:var(--muted);font-weight:700;background:transparent}
+table.t td.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:650}
+table.t tr.tot td{font-weight:800;border-bottom:0}
+table.t .note{display:block;font-size:12.5px;color:var(--muted);font-weight:400;margin-top:2px}
+.sec{margin:18px 0 6px;font-size:16px}
+ul.plain,ol.plain{margin:6px 0;padding-left:20px}
+ul.plain li,ol.plain li{margin:4px 0}
+.dl{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px}
+.dl .big{font-size:20px;font-weight:800;letter-spacing:-.3px}
+.ex h3{font-size:15.5px;margin:16px 0 4px}
+.ex p{margin:4px 0}
+.foot{color:var(--muted);font-size:12.5px;margin-top:22px}
+.welcome{max-width:640px}
+.welcome h2{font-size:22px;margin:10px 0 6px}
+.steps{display:grid;gap:8px;margin:14px 0}
+.steps div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px}
+.steps b{color:var(--accent);margin-right:6px}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:9px 16px;border-radius:999px;font-size:14px;opacity:0;transition:.2s;pointer-events:none;z-index:9}
+.toast.on{opacity:1}
+textarea.copybox{width:100%;height:180px;margin-top:8px;font:13px/1.5 ui-monospace,monospace;border-radius:10px;border:1px solid var(--line);padding:8px;background:var(--card);color:var(--ink)}
+@media print{aside,.tabs,.tools,.back,.sumbar,#conds{display:none!important}main{display:block!important}}
+
+.home{display:inline-block;text-decoration:none;font-size:13px;font-weight:600;margin-bottom:2px}
+.access{margin-top:8px;font-size:13px;color:var(--muted)}
+.access .ok{color:var(--ok);font-weight:700}
+.btn.sm{padding:4px 10px;font-size:13px;text-decoration:none;display:inline-block}
+.item .lock,.item .free{font-size:11px;font-weight:700;margin-left:6px;border-radius:6px;padding:0 5px;vertical-align:1px}
+.item .lock{background:var(--warn-soft);color:var(--warn)}
+.item .free{background:var(--ok-soft);color:var(--ok)}
+.codebox h3{margin:0 0 6px;font-size:17px}
+.codebox p{margin:4px 0 10px}
+.codeform{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.codeform input{flex:1;min-width:200px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:inherit;letter-spacing:.5px;text-transform:uppercase}
+.card.codebox,.card.lockcard{padding:14px;margin:10px 0}
+.lockcard ul{margin:8px 0 0}
+.condhead{font-size:12px;font-weight:800;color:var(--muted);letter-spacing:.3px;margin-bottom:8px}
+.sbcase{grid-column:1/-1;background:var(--accent-soft);color:var(--accent);border-radius:10px;padding:6px 10px;font-size:13px;font-weight:700}
+.case{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px;margin-bottom:12px}
+.case h3{margin:2px 0 8px;font-size:17px;line-height:1.4}
+.case h4{margin:18px 0 8px;font-size:15px}
+.case h4 .hint{font-weight:500;margin-left:4px}
+.cno{display:inline-block;font-size:12px;font-weight:800;color:var(--accent-ink);background:var(--accent);border-radius:6px;padding:1px 7px}
+.case table.t{margin-top:8px}
+.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.shots figure{margin:0}
+.shots img{width:100%;border:1px solid var(--line);border-radius:8px;background:#fff;cursor:zoom-in;display:block}
+.shots figcaption{font-size:12px;color:var(--muted);text-align:center;margin-top:3px}
+details.writ{border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin-bottom:6px;background:var(--bg)}
+details.writ summary{cursor:pointer;font-weight:650}
+details.writ pre{white-space:pre-wrap;font:12.5px/1.6 ui-monospace,"Noto Sans Mono CJK KR",monospace;background:var(--card);border-radius:8px;padding:10px;overflow-x:auto;margin:8px 0}
+#zoom{position:fixed;inset:0;background:rgba(0,0,0,.82);display:none;z-index:20;overflow:auto;padding:14px;text-align:center}
+#zoom.on{display:block}
+#zoom img{max-width:100%;background:#fff;border-radius:6px}
+#zoom .btn{position:fixed;top:12px;right:12px}
+.libbar{margin:10px 0}.libbar input{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:10px;font:inherit;font-size:15px;background:var(--card,#fff);color:inherit}
+#libg{margin:6px 0 10px;flex-wrap:wrap}details.lib summary{line-height:1.5}.libbody{padding:4px 2px 8px}.libbody h4{margin:12px 0 4px}
+
+.land{max-width:860px;margin:0 auto;padding:28px 18px 60px}
+.hero h1{font-size:30px;line-height:1.25;letter-spacing:-.6px;margin:8px 0 10px}
+.hero p.lead{font-size:16.5px;color:var(--ink2);margin:0 0 16px}
+.kicker{font-size:13px;font-weight:800;color:var(--accent);letter-spacing:.3px}
+.btn.big{font-size:16px;padding:11px 18px;border-radius:12px;text-decoration:none;display:inline-block;margin:4px 6px 4px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px;margin:14px 0}
+.grid .card{padding:14px}
+.grid .card b{display:block;margin-bottom:4px}
+.land h2{font-size:21px;margin:34px 0 10px;letter-spacing:-.3px}
+.muted{color:var(--muted)}
+.free{font-size:11px;font-weight:700;background:var(--ok-soft);color:var(--ok);border-radius:6px;padding:0 5px}
+.price{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.price .card{padding:16px}
+.price .amt{font-size:24px;font-weight:800;margin:4px 0}
+.pending{color:var(--muted);font-weight:600}
+.preview{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;max-width:520px}
+.preview img{width:100%;border:1px solid var(--line);border-radius:8px;background:#fff}
+ol.cases{padding-left:0;list-style:none}ol.cases li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin-bottom:6px}
+.faq dt{font-weight:700;margin-top:12px}.faq dd{margin:4px 0 0;color:var(--ink2)}
+</style></head><body><div class="land">
+<section class="hero"><div class="kicker">상업등기 실무 · 2026. 11. 21. 기준 · 무료 공개</div>
+<h1>사례로 쓰는 상업등기 신청서</h1>
+<p class="lead">가상 회사 26곳의 사례 59개를 따라가며 대법원 양식으로 신청서를 채워 보는 전자책과, 등기를 고르고 조건을 누르면 첨부서류·등록면허세·신청수수료·등기 기한이 나오는 길잡이 프로그램을 모두 무료로 공개합니다. 회원가입이나 이용코드 없이 바로 쓰고, 책은 PDF로 내려받습니다.</p>
+<a class="btn primary big" href="app.html">프로그램 열기</a><a class="btn big" href="pdf/sarye-deunggi-book.pdf">책 PDF 내려받기</a><a class="btn big" href="https://github.com/SJNEWPARK/sarye-deunggi" rel="noopener">GitHub</a></section>
+
+<h2>무엇이 들어 있나</h2>
+<div class="grid">
+<div class="card"><b>조건별 첨부서류</b>중임·사임·관할 외 이전·제3자배정 같은 조건을 누르면 그 사안의 서류만 남고, 서류마다 누가 준비하는지와 근거 조문이 붙습니다.</div>
+<div class="card"><b>공과금과 기한 계산</b>대도시 중과, 최저세액, 방문·전자신청 수수료, 초일 산입과 주말·공휴일 이월까지 반영해 마지막 날을 계산합니다.</div>
+<div class="card"><b>대법원 양식 작성례</b>인터넷등기소 공식 양식에 가상 사례를 채운 신청서 이미지 139쪽과 의사록·통지서·공고문 등 서식 작성례 75개를 담았습니다.</div>
+<div class="card"><b>양식 찾기</b>대법원 법인등기 신청서 양식 191종을 이름이나 첨부서류로 찾고, 첨부서면란과 등기신청안내 31종, 첨부서면 예시 10종을 바로 볼 수 있습니다.</div>
+<div class="card"><b>보정 포인트</b>중임일을 결의일로 적는 실수, 잔고증명 기준, 관할 외 이전의 한 곳 신청(2024. 9. 20. 개정) 등 자주 돌아오는 부분을 짚습니다.</div>
+</div>
+
+<h2>담긴 사례 (43개 등기 · 59개 사례, 주식회사·유한회사 법인등기 양식 67종 작성례)</h2><ol class="cases"><li><b>사례 1</b> 임기가 끝나는 사내이사를 다시 선임하는 경우(중임) <span class="muted">· 주식회사 한빛테크</span></li><li><b>사례 2</b> 대표이사가 대표이사직만 사임하고 다른 이사가 대표이사가 되는 경우 <span class="muted">· 주식회사 누리에이아이</span></li><li><b>사례 3</b> 대표이사가 이사해 주소를 바꾸는 경우 <span class="muted">· 주식회사 한빛테크</span></li><li><b>사례 4</b> 서울에서 경기도로 본점을 옮기는 경우(관할 외 이전, 정관 변경) <span class="muted">· 주식회사 누리솔루션</span></li><li><b>사례 5</b> 같은 등기소 관할 안에서 본점을 옮기는 경우(정관 변경 없음) <span class="muted">· 주식회사 한빛테크</span></li><li><b>사례 6</b> 지방에 연구소 지점을 새로 두는 경우 <span class="muted">· 주식회사 다온바이오</span></li><li><b>사례 7</b> 지점을 같은 도시 안 다른 건물로 옮기는 경우 <span class="muted">· 주식회사 다온바이오</span></li><li><b>사례 8</b> 더 이상 쓰지 않는 지점을 폐지하는 경우 <span class="muted">· 주식회사 다온바이오</span></li><li><b>사례 9</b> 투자사에 신주를 배정하는 경우(제3자배정 유상증자, 대도시 5년 이내) <span class="muted">· 주식회사 다온바이오</span></li><li><b>사례 10</b> 대표이사가 토지를 출자하고 신주를 받는 경우(현물출자, 감정·최저세액·중과) <span class="muted">· 주식회사 바른정원</span></li><li><b>사례 11</b> 이익준비금을 자본금으로 옮겨 무상증자하는 경우 <span class="muted">· 주식회사 오름로보틱스</span></li><li><b>사례 12</b> 이익배당의 일부를 주식으로 주는 경우(주식배당) <span class="muted">· 주식회사 오름로보틱스</span></li><li><b>사례 13</b> 투자사가 전환우선주를 보통주로 전환하는 경우 <span class="muted">· 주식회사 오름로보틱스</span></li><li><b>사례 14</b> 결손을 메우려고 주식을 병합해 자본금을 줄이는 경우(무상감자) <span class="muted">· 주식회사 한강물류</span></li><li><b>사례 15</b> 회사가 사들인 자기주식을 이사회 결의로 소각하는 경우 <span class="muted">· 주식회사 다온바이오</span></li><li><b>사례 16</b> 1주의 금액을 5,000원에서 500원으로 나누는 경우(액면분할) <span class="muted">· 주식회사 오름로보틱스</span></li><li><b>사례 17</b> 투자사에 전환사채를 발행하는 경우 <span class="muted">· 주식회사 오름로보틱스</span></li><li><b>사례 18</b> 액면분할로 전환사채의 전환가격이 조정된 경우 <span class="muted">· 주식회사 오름로보틱스</span></li><li><b>사례 19</b> 사채권자가 전환사채의 절반을 주식으로 전환하는 경우 <span class="muted">· 주식회사 오름로보틱스</span></li><li><b>사례 20</b> 신주인수권부사채를 발행하는 경우(비분리형) <span class="muted">· 주식회사 그린셀에너지</span></li><li><b>사례 21</b> 신주인수권부사채의 일부를 조기상환하는 경우 <span class="muted">· 주식회사 그린셀에너지</span></li><li><b>사례 22</b> 신주인수권을 행사해 신주를 발행하는 경우(대도시 5년 이내 중과) <span class="muted">· 주식회사 그린셀에너지</span></li><li><b>사례 23</b> 이익배당에 참가하는 사채를 발행하는 경우 <span class="muted">· 주식회사 한빛테크</span></li><li><b>사례 24</b> 이익참가부사채를 전부 상환하는 경우 <span class="muted">· 주식회사 한빛테크</span></li><li><b>사례 25</b> 상장회사가 전환형 조건부자본증권을 발행하는 경우 <span class="muted">· 주식회사 대한정밀</span></li><li><b>사례 26</b> 조건부자본증권 일부를 상환하는 경우 <span class="muted">· 주식회사 대한정밀</span></li><li><b>사례 27</b> 전환사유가 생겨 조건부자본증권이 주식으로 바뀐 경우 <span class="muted">· 주식회사 대한정밀</span></li><li><b>사례 28</b> 자본금 1억 원 회사를 서울에서 발기설립하는 경우 <span class="muted">· 주식회사 바른정원</span></li><li><b>사례 29</b> 발기인 외에 투자자를 모집해 회사를 세우는 경우(모집설립) <span class="muted">· 주식회사 새봄에듀</span></li><li><b>사례 30</b> 설립 전에 회사 이름을 먼저 확보하는 경우(상호가등기) <span class="muted">· (설립 예정) 주식회사 푸른숲랩</span></li><li><b>사례 31</b> 상호를 바꾸고 목적을 추가하는 경우 <span class="muted">· 주식회사 누리솔루션 → 주식회사 누리에이아이</span></li><li><b>사례 32</b> 투자 유치에 대비해 발행할 주식의 총수를 늘리는 경우 <span class="muted">· 주식회사 오름로보틱스</span></li><li><b>사례 33</b> 액면주식을 무액면주식으로 바꾸는 경우 <span class="muted">· 주식회사 이음소프트</span></li><li><b>사례 34</b> 임직원 스톡옵션을 위해 주식매수선택권 규정을 두는 경우 <span class="muted">· 주식회사 새봄에듀</span></li><li><b>사례 35</b> 자회사를 흡수합병하고 신주를 내주는 경우(존속회사 변경 + 소멸회사 해산) <span class="muted">· 주식회사 한결물산 ← 주식회사 한결유통</span></li><li><b>사례 36</b> 두 회사가 합쳐 새 회사를 세우는 경우(신설합병) <span class="muted">· 주식회사 동행메디 (← 동행헬스·동행케어)</span></li><li><b>사례 37</b> 사업부를 떼어 100% 자회사를 세우는 경우(물적분할) <span class="muted">· 주식회사 그린셀에너지 → 주식회사 그린셀모빌리티</span></li><li><b>사례 38</b> 회사를 둘로 나누고 원래 회사는 소멸하는 경우(소멸분할 — 해산등기) <span class="muted">· 주식회사 한강물류 → 한강냉장·한강택배</span></li><li><b>사례 39</b> 사업부를 떼어 다른 회사에 합치는 경우(흡수분할합병) <span class="muted">· 주식회사 다온바이오 → 주식회사 메디온진단</span></li><li><b>사례 40</b> 떼어 낸 사업부와 다른 회사를 합쳐 새 회사를 세우는 경우(신설분할합병) <span class="muted">· 주식회사 가람푸드(분할) + 주식회사 바다식품(소멸) → 주식회사 가람바다푸드</span></li><li><b>사례 41</b> 주식회사를 유한회사로 바꾸는 경우(조직변경) <span class="muted">· 주식회사 해솔컨설팅 → 유한회사 해솔컨설팅</span></li><li><b>사례 42</b> 사업을 접고 주주총회로 해산하는 경우(청산인 선임) <span class="muted">· 주식회사 소담푸드</span></li><li><b>사례 43</b> 청산인이 사임하고 후임 청산인을 뽑는 경우 <span class="muted">· 주식회사 미래인쇄</span></li><li><b>사례 44</b> 채권신고 공고를 거쳐 청산을 끝내는 경우 <span class="muted">· 주식회사 소담푸드</span></li><li><b>사례 45</b> 해산 결의를 했던 회사가 다시 영업을 이어 가는 경우(회사계속) <span class="muted">· 주식회사 새길건설</span></li><li><b>사례 46</b> 자본금 5천만 원으로 유한회사를 세우는 경우(서울, 대도시 중과) <span class="muted">· 유한회사 하늘정원</span></li><li><b>사례 47</b> 유한회사가 같은 관할 안에서 본점을 옮기는 경우 <span class="muted">· 유한회사 바람식품</span></li><li><b>사례 48</b> 유한회사가 서울에서 경기도로 본점을 옮기는 경우(관할 외, 정관 변경) <span class="muted">· 유한회사 하늘가든</span></li><li><b>사례 49</b> 유한회사가 상호를 바꾸는 경우 <span class="muted">· 유한회사 하늘정원 → 유한회사 하늘가든</span></li><li><b>사례 50</b> 유한회사 이사가 사임하고 새 이사를 뽑는 경우 <span class="muted">· 유한회사 하늘가든</span></li><li><b>사례 51</b> 유한회사 대표이사가 바뀌는 경우 <span class="muted">· 유한회사 하늘가든</span></li><li><b>사례 52</b> 유한회사 대표이사가 이사해 주소를 바꾸는 경우 <span class="muted">· 유한회사 하늘가든</span></li><li><b>사례 53</b> 유한회사가 새 사원을 받아 자본금을 늘리는 경우 <span class="muted">· 유한회사 바람식품</span></li><li><b>사례 54</b> 유한회사가 자본금을 줄이는 경우 <span class="muted">· 유한회사 바람식품</span></li><li><b>사례 55</b> 유한회사가 다른 유한회사를 흡수합병하는 경우 <span class="muted">· 유한회사 바람식품 ← 유한회사 바람유통</span></li><li><b>사례 56</b> 두 유한회사가 합쳐 새 유한회사를 세우는 경우(신설합병) <span class="muted">· 유한회사 새솔 (← 솔향·솔잎)</span></li><li><b>사례 57</b> 유한회사를 해산하고 청산인을 뽑는 경우 <span class="muted">· 유한회사 들꽃공방</span></li><li><b>사례 58</b> 유한회사 청산을 끝내는 경우 <span class="muted">· 유한회사 들꽃공방</span></li><li><b>사례 59</b> 해산한 유한회사가 다시 영업하는 경우(회사계속) <span class="muted">· 유한회사 솔빛</span></li></ol>
+<div class="preview"><img src="img/case1_1.jpg" alt="사례 1 신청서 작성례 1쪽"><img src="img/case1_2.jpg" alt="사례 1 신청서 작성례 2쪽"></div>
+<p class="muted">사례 1 작성례. 회사·사람·금액은 모두 가상입니다.</p>
+
+<h2 id="download">내려받기</h2>
+<div class="price">
+<div class="card"><b>본책</b><div class="amt">PDF</div><ul class="plain"><li>사례 59개 · 신청서 작성례 · 부록 A~E</li><li><a href="pdf/sarye-deunggi-book.pdf">사례로 쓰는 상업등기 신청서 내려받기</a></li></ul></div>
+<div class="card"><b>별책 양식집</b><div class="amt">PDF</div><ul class="plain"><li>법인등기 신청서 양식 191종 · 첨부서면란 색인</li><li><a href="pdf/sarye-deunggi-forms.pdf">별책 양식집 내려받기</a></li></ul></div>
+</div>
+<p class="muted">책과 원고는 <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.ko" rel="noopener">크리에이티브 커먼즈 저작자표시-비영리 4.0 국제 라이선스(CC BY-NC 4.0)</a>로, 프로그램 코드는 MIT 라이선스로 공개합니다. 지은이와 책 이름을 밝히면 비영리 목적으로 자유롭게 복제·배포·수정할 수 있습니다. 원고와 소스는 <a href="https://github.com/SJNEWPARK/sarye-deunggi" rel="noopener">GitHub</a>에 있습니다.</p>
+
+<h2>자주 묻는 질문</h2><dl class="faq">
+<dt>정말 전부 무료인가요?</dt><dd>네. 프로그램의 모든 편과 사례 59개, 작성례 이미지, 양식 찾기, 책 PDF까지 회원가입이나 이용코드 없이 씁니다.</dd>
+<dt>내 사안에 그대로 써도 되나요?</dt><dd>조건을 바꿔 첨부서류·공과금·기한을 확인하는 데 쓰되, 실제 신청 전에는 관할 등기소 안내와 최신 법령·양식을 다시 확인하세요.</dd>
+<dt>법령이 바뀌면요?</dt><dd>바뀐 내용은 GitHub 저장소에 고쳐 올리고, 화면과 책에 기준일을 표시합니다.</dd>
+<dt>틀린 곳을 발견하면요?</dt><dd><a href="https://github.com/SJNEWPARK/sarye-deunggi/issues" rel="noopener">GitHub 이슈</a>로 알려 주세요.</dd>
+</dl>
+
+<h2>알려 드립니다</h2>
+<p class="muted">이 책과 프로그램은 2026. 11. 21. 현재 법령·규칙·선례와 대법원 인터넷등기소 신청서 안내를 바탕으로 한 일반 정보입니다. 등기서류 작성이나 제출을 대행하는 서비스가 아니며, 개별 사건은 관할 등기소나 법무사·변호사에게 확인하세요. 신청서 양식의 출처는 대법원 인터넷등기소입니다.</p>
+</div></body></html>

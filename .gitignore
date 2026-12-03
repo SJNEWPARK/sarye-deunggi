@@ -1,0 +1,13 @@
+# 빌드 중간 파일 (book/*.html은 node build.js로 다시 만듭니다)
+book/*
+!book/.gitkeep
+__pycache__/
+*.pyc
+node_modules/
+.netlify/
+.DS_Store
+Thumbs.db
+# 비밀 값은 저장소에 두지 않습니다
+secret/
+.env
+*.key
